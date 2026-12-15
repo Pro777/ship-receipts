@@ -811,7 +811,7 @@ export function renderRunwayHtml(): string {
   <a class="skip-link" href="#timeline">Skip to receipts</a>
   <main>
     <header class="shell">
-      <a class="brand" href="https://github.com/Spitfire-Cowboy/ship-receipts">
+      <a class="brand" href="https://github.com/Pro777/ship-receipts">
         <span class="mark" aria-hidden="true"></span>
         <span>ship-receipts runway</span>
       </a>
