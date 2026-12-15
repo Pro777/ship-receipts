@@ -10,8 +10,8 @@ Start here:
 - [Game mode status](./game-mode/README.md)
 - [Schema](../schema/) — the receipt/card JSON schema(s)
 - [Examples](../examples/) — sample receipts
-- [Public repo](https://github.com/Spitfire-Cowboy/ship-receipts)
-- [Issue tracker](https://github.com/Spitfire-Cowboy/ship-receipts/issues)
+- [Public repo](https://github.com/Pro777/ship-receipts)
+- [Issue tracker](https://github.com/Pro777/ship-receipts/issues)
 
 Reference and deeper background:
 - [Site Genome Prompt Spec v1](./specs/site-genome-prompt-v1.md)

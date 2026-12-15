@@ -3,13 +3,13 @@
   "version": "0.1.0",
   "description": "Local scoring engine and proof-envelope exporter for ship receipts.",
   "license": "Apache-2.0",
-  "homepage": "https://github.com/Spitfire-Cowboy/ship-receipts#readme",
+  "homepage": "https://github.com/Pro777/ship-receipts#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Spitfire-Cowboy/ship-receipts.git"
+    "url": "git+https://github.com/Pro777/ship-receipts.git"
   },
   "bugs": {
-    "url": "https://github.com/Spitfire-Cowboy/ship-receipts/issues"
+    "url": "https://github.com/Pro777/ship-receipts/issues"
   },
   "keywords": [
     "cli",

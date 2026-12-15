@@ -22,13 +22,13 @@ describe("release guardrails", () => {
   it("keeps public package metadata pointed at the canonical repo", async () => {
     const pkg = JSON.parse(await readFile(new URL("../package.json", import.meta.url), "utf8"));
 
-    expect(pkg.homepage).toBe("https://github.com/Spitfire-Cowboy/ship-receipts#readme");
+    expect(pkg.homepage).toBe("https://github.com/Pro777/ship-receipts#readme");
     expect(pkg.repository).toEqual({
       type: "git",
-      url: "git+https://github.com/Spitfire-Cowboy/ship-receipts.git",
+      url: "git+https://github.com/Pro777/ship-receipts.git",
     });
     expect(pkg.bugs).toEqual({
-      url: "https://github.com/Spitfire-Cowboy/ship-receipts/issues",
+      url: "https://github.com/Pro777/ship-receipts/issues",
     });
     expect(pkg.keywords).toEqual(
       expect.arrayContaining(["cli", "json-schema", "provenance", "receipts", "verification"]),

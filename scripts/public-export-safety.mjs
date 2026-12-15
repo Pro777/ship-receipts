@@ -9,10 +9,6 @@ export const DEFAULT_PATTERNS = [
   { pattern: /~\//g, label: "tilde home path" },
   { pattern: /ship-receipts-private/g, label: "private repo name" },
   { pattern: /proofofship-private/g, label: "private verifier repo name" },
-  { pattern: /https:\/\/github\.com\/Pro777\/ship-receipts\b/g, label: "legacy ship-receipts repo URL" },
-  { pattern: /git@github\.com:Pro777\/ship-receipts(?:\.git)?\b/g, label: "legacy ship-receipts SSH URL" },
-  { pattern: /https:\/\/github\.com\/Pro777\/proofofship\b/g, label: "legacy proofofship repo URL" },
-  { pattern: /git@github\.com:Pro777\/proofofship(?:\.git)?\b/g, label: "legacy proofofship SSH URL" },
 ];
 
 async function collectFiles(rootDir) {

@@ -24,7 +24,7 @@ Create a receipt:
 ship-receipts create \
   --name "ship-receipts" \
   --kind repo \
-  --url "https://github.com/Spitfire-Cowboy/ship-receipts" \
+  --url "https://github.com/Pro777/ship-receipts" \
   --subject "Example Builder" \
   --output receipt.json
 ```
@@ -60,7 +60,7 @@ The simplest workflow is:
 ship-receipts create \
   --name "ship-receipts" \
   --kind repo \
-  --url "https://github.com/Spitfire-Cowboy/ship-receipts" \
+  --url "https://github.com/Pro777/ship-receipts" \
   --subject "Example Builder" \
   --output receipt.json
 
